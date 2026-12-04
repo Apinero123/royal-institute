@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Portal - Royal Institute</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="padding-top: 120px; background-color: #f4f6f9; color: #333;">
+
+    <header>
+        <div class="logo">👑 Royal Institute [TEACHER]</div>
+        <nav><a href="index.html" class="nav-btn">Logout</a></nav>
+    </header>
+
+    <main style="max-width: 800px; margin: 0 auto; padding: 20px;">
+        <h1 style="color: #0B1B3D;">Teacher Portal</h1>
+        <p>Welcome back, Professor. Select a student to upload or change their grades.</p>
+
+        <!-- Grade Form -->
+        <div style="background: white; padding: 30px; border-radius: 8px; margin-top: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+            <h3 style="margin-bottom: 20px; color: #0B1B3D;">Upload Student Grades</h3>
+            <form class="contact-form" style="display: flex; flex-direction: column; gap: 15px;">
+                <input type="text" placeholder="Student Name" style="border: 2px solid #ddd; padding: 10px;" required>
+                <input type="text" placeholder="Subject / Course" style="border: 2px solid #ddd; padding: 10px;" required>
+                <input type="number" placeholder="Final Grade (0-20)" min="0" max="20" style="border: 2px solid #ddd; padding: 10px;" required>
+                <button type="submit" class="btn-submit">Submit Grade</button>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>

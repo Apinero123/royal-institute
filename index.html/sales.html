@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Dashboard - Royal Institute</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="padding-top: 120px; background-color: #f4f6f9; color: #333;">
+
+    <!-- Navigation Menu Bar -->
+    <header>
+        <div class="logo">👑 Royal Institute [SALES]</div>
+        <nav>
+            <a href="index.html" class="nav-btn">Exit System</a>
+        </nav>
+    </header>
+
+    <!-- Sales Panel -->
+    <main style="max-width: 1100px; margin: 0 auto; padding: 20px;">
+        <h1 style="color: #0B1B3D; margin-bottom: 30px;">Sales & Admissions Dashboard</h1>
+        
+        <!-- Sales Stats Row -->
+        <div style="display: flex; gap: 20px; margin-bottom: 40px; flex-wrap: wrap;">
+            <div style="background-color: #0B1B3D; color: white; padding: 20px; border-radius: 8px; flex: 1; min-width: 220px; border-left: 5px solid #28a745;">
+                <h3>New Leads Today</h3>
+                <p style="font-size: 30px; font-weight: bold; margin: 10px 0 0 0;">12</p>
+            </div>
+            <div style="background-color: #0B1B3D; color: white; padding: 20px; border-radius: 8px; flex: 1; min-width: 220px; border-left: 5px solid #ffc107;">
+                <h3>Pending Follow-ups</h3>
+                <p style="font-size: 30px; font-weight: bold; margin: 10px 0 0 0;">5</p>
+            </div>
+            <div style="background-color: #0B1B3D; color: white; padding: 20px; border-radius: 8px; flex: 1; min-width: 220px; border-left: 5px solid #D4AF37;">
+                <h3>Converted Students</h3>
+                <p style="font-size: 30px; font-weight: bold; margin: 10px 0 0 0;">34</p>
+            </div>
+        </div>
+
+        <!-- Incoming Leads Table -->
+        <h2 style="color: #0B1B3D; margin-bottom: 15px;">Recent Inquiries (From Contact Form)</h2>
+        <div style="background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                <thead>
+                    <tr style="background-color: #0B1B3D; color: white;">
+                        <th style="padding: 12px;">Date</th>
+                        <th style="padding: 12px;">Prospect Name</th>
+                        <th style="padding: 12px;">Email</th>
+                        <th style="padding: 12px;">Interested In</th>
+                        <th style="padding: 12px;">Action Required</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 12px; color: #666;">Today</td>
+                        <td style="padding: 12px; font-weight: bold;">Alejandro Gómez</td>
+                        <td style="padding: 12px;">alejandro@email.com</td>
+                        <td style="padding: 12px; color: #D4AF37; font-weight: bold;">Software Engineering</td>
+                        <td style="padding: 12px;"><button style="background-color: #28a745; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: bold;">Call Client</button></td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #ddd;">
+                        <td style="padding: 12px; color: #666;">Yesterday</td>
+                        <td style="padding: 12px; font-weight: bold;">Valeria Santos</td>
+                        <td style="padding: 12px;">valeria.s@email.com</td>
+                        <td style="padding: 12px; color: #D4AF37; font-weight: bold;">International Business</td>
+                        <td style="padding: 12px;"><button style="background-color: #ffc107; color: black; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: bold;">Send Email</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+</body>
+</html>

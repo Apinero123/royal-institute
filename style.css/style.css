@@ -1,0 +1,459 @@
+/* Estilos generales y tipografía */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Barra de navegación */
+header {
+    background-color: #0B1B3D; /* Azul Marino Real */
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #D4AF37; /* Dorado */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #D4AF37; /* El enlace brilla en dorado al pasar el mouse */
+}
+
+/* Sección de Bienvenida */
+.hero {
+    background-linear-gradient: (rgba(11, 27, 61, 0.8), rgba(11, 27, 61, 0.8));
+    background-color: #0B1B3D;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #e0e0e0;
+    margin-bottom: 30px;
+}
+
+/* Botón elegante */
+.btn-info {
+    background-color: #D4AF37;
+    color: #0B1B3D;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-info:hover {
+    background-color: #fff;
+    color: #0B1B3D;
+}
+/* About Us Section Styles */
+.about-section {
+    padding: 60px 20px;
+    background-color: #0d224d; /* Slightly lighter royal blue */
+    max-width: 800px;
+    margin: 40px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.about-section h2 {
+    color: #D4AF37; /* Gold */
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #f0f0f0;
+}
+
+/* Contact Us Section Styles */
+.contact-section {
+    padding: 60px 20px;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+.contact-section h2 {
+    color: #D4AF37; /* Gold */
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Form Layout */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    padding: 12px;
+    border: 2px solid #0d224d;
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #333333;
+    font-size: 16px;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #D4AF37; /* Border turns gold when typing */
+}
+
+/* Gold Submit Button */
+.btn-submit {
+    background-color: #D4AF37;
+    color: #0B1B3D;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #ffffff;
+    color: #0B1B3D;
+}
+/* Courses Section Layout */
+.courses-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Individual Course Card */
+.course-card {
+    background-color: #0d224d; /* Dark blue box */
+    border: 1px solid rgba(212, 175, 55, 0.2); /* Soft gold border */
+    border-radius: 10px;
+    width: 320px;
+    padding: 30px 25px;
+    text-align: left;
+    box-sizing: border-box;
+    position: relative;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Card movements when you hover over it */
+.course-card:hover {
+    transform: translateY(-8px); /* Elevates the card smoothly */
+    border-color: #D4AF37; /* Border turns solid gold */
+}
+
+/* Elegant tiny tag inside the card */
+.course-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: rgba(212, 175, 55, 0.2);
+    color: #D4AF37;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+.course-card h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    color: #cccccc;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+/* Enrollment button inside cards */
+.btn-enroll {
+    background-color: transparent;
+    color: #D4AF37;
+    border: 2px solid #D4AF37;
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-enroll:hover {
+    background-color: #D4AF37;
+    color: #0B1B3D;
+}
+/* Container for the logo image */
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* Perfect alignment for your new clean text logo */
+.logo-img {
+    height: 42px; /* Altura ideal para que las letras luzcan nítidas y ordenadas */
+    width: auto;
+    object-fit: contain;
+}
+/* New Premium Hero Section Layout */
+.hero-section {
+    background-image: url('https://unsplash.com'); /* Foto real de alta calidad */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh; /* Ocupa el 80% del alto de la pantalla */
+    margin-top: 60px; /* Evita que la barra de navegación tape el contenido */
+    position: relative;
+}
+
+/* Dark layer on top of the image so the white text is perfectly readable */
+.hero-overlay {
+    background-color: rgba(11, 27, 61, 0.75); /* Filtro azul marino oscuro con transparencia */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Centered content box */
+.hero-content {
+    max-width:800px;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    color: #ffffff; /* El título principal va en blanco para contrastar */
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    color: #f0f4f8;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+/* Button Row Design */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Primary Button (Solid Blue with Gold Border/Hover) */
+.btn-main {
+    background-color: #D4AF37; /* Dorado */
+    color: #0B1B3D !important;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 14px 28px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-main:hover {
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(252, 252, 252, 0.4);
+}
+
+/* Secondary Button (Transparent with White Border) */
+.btn-secondary {
+    background-color: transparent;
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 12px 26px;
+    border: 2px solid #ffffff;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #ffffff;
+    color: #0B1B3D !important;
+}
+/* Container for the logo image */
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* Perfect alignment for your new corporate emblem */
+.logo-img {
+    height: 48px; /* Altura ideal para el texto de dos líneas */
+    width: auto;
+    object-fit: contain;
+}
+/* Fuerza al contenedor del logo a mostrarse */
+.logo-link {
+    display: flex !important;
+    align-items: center !important;
+    text-decoration: none !important;
+    min-width: 200px !important; /* Le da un espacio seguro a lo ancho */
+}
+
+/* Fuerza a la imagen del logo a tomar el tamaño correcto */
+.logo-img {
+    display: block !important;
+    height: 45px !important; /* Altura perfecta para el menú */
+    width: 25px !important;  /* Mantiene la proporción de las letras */
+    max-width: 50% !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+/* Controla el tamaño para que no se vea gigante */
+.logo-container img {
+    height: 25px; /* Ajusta la altura a tu gusto */
+    width: 25px;  /* Mantiene la proporción para que no se deforme */
+    display: block;
+}
+/* Esto apunta directamente a la imagen de tu logo */
+.logo-universidad {
+    height: 25px !important; /* Fuerza el tamaño de alto a 25px */
+    width: auto !important;   /* Mantiene la proporción perfecta sin deformar */
+    display: block;           /* Elimina espacios vacíos fantasmas debajo */
+}
+/* ==========================================================================
+   FRANJA PUBLICITARIA FLUIDA (ANNOUNCEMENT STRIP)
+   ========================================================================== */
+.announcement-strip {
+    width: 100%;
+    min-height: 42px; /* Equivale aproximadamente a un centímetro de alto visual */
+    background: linear-gradient(90deg, #1a365d 0%, #2a4365 50%, #1a365d 100%);
+    border-bottom: 2px solid #ecc94b; /* Delgada línea dorada de acento */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 24px;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+    z-index: 99;
+    position: relative;
+}
+
+.strip-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.strip-badge {
+    background: #ecc94b; /* Dorado corporativo */
+    color: #1a365d;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+.strip-text {
+    color: #f7fafc;
+    font-size: 13px;
+    margin: 0;
+    letter-spacing: 0.2px;
+}
+
+/* BOTÓN INTERACTIVO COMPATIBLE CON LOGIN */
+.btn-strip-action {
+    background: #ffffff;
+    color: #1a365d;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    white-space: nowrap; /* Evita que el texto del botón se rompa en dos líneas */
+}
+
+/* Efecto Dinámico al pasar el mouse por encima */
+.btn-strip-action:hover {
+    background: #ecc94b; /* Se ilumina en dorado */
+    color: #1a365d;
+    transform: scale(1.05); /* Micro-interacción responsiva */
+    box-shadow: 0 6px 15px rgba(236, 201, 75, 0.3);
+}
+
+/* Ajuste responsive para celulares */
+@media (max-width: 768px) {
+    .announcement-strip {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 15px;
+        text-align: center;
+    }
+    .strip-content {
+        flex-direction: column;
+        gap: 6px;
+    }
+    .btn-strip-action {
+        width: 100%;
+        text-align: center;
+    }
+}
+.strip-text {
+    text-align: center; /* Esto centra el texto de forma automática */
+    color: #f7fafc;
+    font-size: 13px;
+}
+
+
+
+
+
+
+
+
